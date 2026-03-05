@@ -1,72 +1,60 @@
 # Project: big-website
 
 ## Overview
-[Brief description of what this project does]
+BIG Intelligence corporate website. Single-page layout showcasing Nexus — the AI engineering intelligence layer for automotive. Dark theme, institutional-grade credibility.
 
-**Status**: 🚧 In Development / ✅ Production / 🧪 Testing
+**Status**: 🚧 In Development
 
 ## Tech Stack
 - **Type**: Website
-- **Framework**: [Next.js/React/Vue/etc]
-- **Deployment**: [Netlify/Vercel/GitHub Pages/Google Cloud]
-- **IDE**: Antigravity
-- **Languages**: [JavaScript/TypeScript/Python/etc]
+- **Framework**: Next.js 14 (App Router)
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Fonts**: Bebas Neue, DM Sans, DM Mono (via next/font)
+- **Deployment**: Netlify
+- **Languages**: TypeScript
 
 ## Project Structure
 ```
 /
-├── src/          # Source code
-├── public/       # Static assets
-├── config/       # Configuration files
-└── tests/        # Test files
+├── app/              # Next.js App Router pages
+│   ├── layout.tsx    # Root layout with fonts + metadata
+│   ├── page.tsx      # Home (all sections)
+│   ├── nexus/        # Nexus stub page
+│   └── contact/      # Contact page
+├── components/
+│   ├── layout/       # Navbar, Footer
+│   ├── sections/     # Hero, NexusOverview, etc.
+│   └── ui/           # Button, StatCard, etc.
+├── public/images/    # Logo, icon assets
+├── styles/           # globals.css with CSS variables
+└── netlify.toml      # Netlify deploy config
 ```
 
 ## Active Agent
-**Current Role**: [Architect/Frontend Dev/Backend Dev/N8N Specialist/Voice AI Engineer/DevOps/QA Tester/Code Reviewer]
+**Current Role**: Frontend Dev
 
-**Agent Context**: [What phase of development, what you're focusing on]
+**Agent Context**: Building site from scratch per full spec. Phase-by-phase.
 
-## Development Workflow
-1. Work in feature branches (`git checkout -b feature/feature-name`)
-2. Test locally before committing
-3. Create PR for review
-4. Deploy via [platform]
+## Key Rules
+- Nexus is THE product. UGP is proof-of-process only — never co-equal.
+- Dark theme only (#080B0F). No light mode.
+- No consulting/services language. Product company voice.
+- No stock photography. No fake testimonials.
+- Team: Karl Clark + RaSheem Barnett only. No others.
+- Fonts: Bebas Neue + DM Sans + DM Mono only. Never Inter/Roboto/Arial.
+- $50B+ warranty figure anchors hero stats + conviction statement.
 
 ## Deployment
-- **Platform**: [Netlify/Vercel/GCP]
+- **Platform**: Netlify
 - **Production Branch**: main
-- **Preview Branches**: All feature branches
 - **Build Command**: `npm run build`
-- **Output Directory**: `dist` or `build` or `out`
-- **Environment Variables**: See `.env.example`
-
-## Environment Variables
-```bash
-# Copy to .env and fill in values
-# See .env.example for all required variables
-```
+- **Output Directory**: `.next`
 
 ## Current Sprint/Tasks
-- [ ] [Task 1]
-- [ ] [Task 2]
-- [ ] [Task 3]
-
-## Completed Tasks
-- [x] [Date] - [Completed task description]
-
-## Known Issues
-- [Issue description and tracking number if applicable]
-
-## Notes & Decisions
-- **[Date]**: [Decision or important note]
-
-## Resources
-- [Link to design files]
-- [Link to documentation]
-- [Link to staging environment]
-- [Link to production]
-
-## Team & Access
-- **Repository**: [GitHub URL]
-- **Deployment Dashboard**: [Platform URL]
-- **Project Management**: [Notion/Trello/etc URL]
+- [x] Phase 1: Foundation (Next.js, fonts, globals.css, layout, netlify.toml)
+- [ ] Phase 2: UI Components
+- [ ] Phase 3: Section Components
+- [ ] Phase 4: Assembly + Animation
+- [ ] Phase 5: Routes + Deploy Config
